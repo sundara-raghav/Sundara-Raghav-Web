@@ -19,7 +19,7 @@
 
   <!-- Navbar -->
   <nav
-    class="fixed top-0 left-0 w-full z-50 glass-card border-b-0 rounded-none px-6 py-4 flex justify-between items-center transition-all duration-300"
+    class="fixed top-0 left-0 w-full z-50 bg-white/50 dark:bg-gray-800/50 border-transparent shadow-none backdrop-blur-none rounded-none px-6 py-4 flex justify-between items-center transition-all duration-300"
     id="navbar">
     <div class="text-2xl font-bold tracking-tighter hover:text-accent-primary transition-colors cursor-pointer">
       Digital Space
@@ -1092,10 +1092,32 @@
 
       <!-- Certifications Section -->
       <section id="certifications" class="py-14 bg-white dark:bg-gray-900">
-        <div class="container mx-auto px-6 max-w-4xl">
+        <div class="container mx-auto px-6 max-w-6xl">
           <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-gradient">Certifications</h2>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Certification 0 -->
+            <div
+              class="glass-card p-6 flex flex-col gap-4 hover:shadow-lg transition-all duration-300 md:hover:scale-[1.02] group border-l-4 border-l-gray-900 dark:border-l-white h-full">
+              <div class="flex items-start justify-between">
+                <div
+                  class="w-12 h-12 rounded-lg bg-gray-100 dark:bg-gray-800 flex items-center justify-center flex-shrink-0 overflow-hidden p-1">
+                  <svg viewBox="0 0 24 24" class="w-9 h-9 text-gray-900 dark:text-white" fill="currentColor"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M12 0C5.371 0 0 5.372 0 12c0 5.304 3.438 9.798 8.205 11.386.6.111.795-.261.795-.577v-2.233c-3.338.725-4.033-1.417-4.033-1.417-.546-1.387-1.333-1.755-1.333-1.755-1.089-.745.083-.73.083-.73 1.205.085 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.503 11.503 0 0 1 6.003 0c2.291-1.552 3.297-1.23 3.297-1.23.653 1.652.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.103.823 2.222v3.293c0 .319.192.694.801.576C20.565 21.796 24 17.302 24 12c0-6.628-5.373-12-12-12z" />
+                  </svg>
+                </div>
+              </div>
+              <div>
+                <h3
+                  class="text-lg font-bold text-gray-900 dark:text-white group-hover:text-gray-700 dark:group-hover:text-gray-200 transition-colors leading-tight">
+                  GitHub Copilot (GH:300)</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-400 mt-2">GitHub</p>
+                <p class="text-xs text-gray-500 dark:text-gray-500 mt-1">Sept 2026</p>
+              </div>
+            </div>
+
             <!-- Certification 0 -->
             <div
               class="glass-card p-6 flex flex-col gap-4 hover:shadow-lg transition-all duration-300 md:hover:scale-[1.02] group border-l-4 border-l-gray-700 h-full">
@@ -1216,9 +1238,9 @@
               </div>
             </div>
 
-            <!-- Certification 6 -->
+            <!-- Certification 7 -->
             <div
-              class="glass-card p-6 flex flex-col gap-4 hover:shadow-lg transition-all duration-300 md:hover:scale-[1.02] group border-l-4 border-l-orange-500 h-full w-full md:col-span-2 md:max-w-md md:mx-auto">
+              class="glass-card p-6 flex flex-col gap-4 hover:shadow-lg transition-all duration-300 md:hover:scale-[1.02] group border-l-4 border-l-orange-500 h-full">
               <div class="flex items-start justify-between">
                 <div
                   class="w-12 h-12 rounded-lg bg-orange-100 dark:bg-orange-900/20 flex items-center justify-center flex-shrink-0 overflow-hidden">

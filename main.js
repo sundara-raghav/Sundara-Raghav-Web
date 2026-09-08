@@ -333,7 +333,6 @@ function initScrollReveal() {
         ['#projects .group', 'sr-up', 130, 0, null],
         ['#certifications .glass-card', 'sr-scale', 100, 0, null],
         ['.faq-item', 'sr-up', 90, 0, null],
-        ['#contact .space-y-4', 'sr-left', 0, 0, null],
         ['#contact form', 'sr-right', 0, 160, null],
     ];
 
