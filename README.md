@@ -44,7 +44,6 @@ Sundara-Raghav-Web/
 ├── src/                       # Source assets
 ├── dist/                      # Production build output (auto-generated)
 │   ├── index.html
-│   ├── Sundara-Raghav-G_Resume.pdf
 │   └── assets/
 │       ├── index-*.css
 │       └── index-*.js
